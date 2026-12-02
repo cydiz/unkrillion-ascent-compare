@@ -1,0 +1,1 @@
+{"name":"unkrillion-ascent-compare","version":"1.0.0","description":"Compare two seven-round daily ascents offline","license":"MIT","bin":{"ascent-compare":"cli.cjs"},"files":["cli.cjs","score.js","README.md","LICENSE"],"engines":{"node":">=18"}}

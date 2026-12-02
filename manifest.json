@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Daily Ascent Comparison","version":"1.0.0","description":"Compare two seven-round Unkrillion scores and download a round-by-round CSV offline.","action":{"default_popup":"index.html"}}
