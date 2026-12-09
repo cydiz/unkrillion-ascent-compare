@@ -11,4 +11,14 @@ With Node.js 18 or later, install the downloaded tarball using `npm install ./un
 ## Read the result
 One daily point lifts the player ten metres. Remaining depth is 7000 minus ten times the score. Equal totals tie even if the players earned their points in different rounds. For example, moving a 10 from the first to the second round leaves the total unchanged. Use the seven daily rounds only; single-card practice uses a different depth scale.
 
+## Compatible 7-round daily editions
+All 7-round, 700-point daily editions on **Unkrillion.cc** use the same scoring scale (`0, 10, 15, 30, 60, 85, 100`) and work directly with this comparison tool:
+
+- [Unkrillion — Daily Reverse Trivia](https://unkrillion.cc/) (7 daily reverse-trivia answers, 60s timer)
+- [Krillion Movies](https://unkrillion.cc/krillion-movies/) (7 daily cinema rarity prompts + Reverse Movies mode)
+- [Krillion Geography](https://unkrillion.cc/krillion-geography/) (7 daily world map, capital, river & border rarity prompts)
+- [Krillion Sports](https://unkrillion.cc/krillion-sports/) (7 daily NBA, NFL, soccer, F1, tennis & Olympic rarity prompts)
+
+For endless practice without a daily cap, see [Unkrillion & Krillion Unlimited](https://unkrillion.cc/unlimited-mode/), our roundup of [free games like Krillion](https://unkrillion.cc/games-like-krillion/), or the [frameless HTML5 embed widget](https://unkrillion.cc/embed-game/).
+
 MIT covers these companion files only. No game assets, answer bank or player data are included.
